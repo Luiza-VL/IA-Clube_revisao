@@ -52,18 +52,18 @@ tags:
 ### Plataforma e apresentação do curso
 * Antes de o curso ser aberto, a plataforma já o exibe com 50% de progresso concluído.
 
-![](imagens/Pasted%20image%2020261209134921.png)
+![](../imagens/Pasted%20image%2020261209134921.png)
 
 * Na primeira pesquisa pelo curso na plataforma, ele não apareceu nos resultados, passando a ser exibido normalmente na segunda tentativa.
 
-![](imagens/Captura%20de%20tela%202026-12-09%20134653.png)
+![](../imagens/Captura%20de%20tela%202026-12-09%20134653.png)
 
-![](imagens/Captura%20de%20tela%202026-12-09%20134806.png)
+![](../imagens/Captura%20de%20tela%202026-12-09%20134806.png)
 
 * Na apresentação, o trecho *"Ao final, você será capaz de comparar o ChatGPT com o Claude..."* chamou a atenção por citar especificamente o Claude no curso de GPT, quando mencionar a comparação com outras ferramentas de IA de forma geral poderia ficar mais alinhado.
 * Este curso apresenta uma barra lateral que não existe no *Claude Essentials*, ficando pendente verificar qual dos dois padrões é o mais recente para atualizar as observações do curso anterior.
 
-![](imagens/Pasted%20image%2020261209135347.png)
+![](../imagens/Pasted%20image%2020261209135347.png)
 
 ### Lição 1 — Conta, plano e botões
 * Na frase *"Quem pula essa verificação costuma confundir uma cota esgotada com erro de procedimento"*, a expressão *"cota esgotada"* pode ser menos familiar para quem está começando sem pré-requisito; usar *"limite"* (termo exibido pelo próprio ChatGPT antes do reset) talvez deixe a leitura mais simples.
@@ -72,7 +72,7 @@ tags:
 * No questionário, a opção de mudar a resposta após responder para ver o motivo de as outras alternativas estarem erradas aparece apenas na primeira parte.
 * A imagem exibida na lição aparece bem grande na tela, mas não prejudica a visualização.
 
-![](imagens/Pasted%20image%2020261209140331.png)
+![](../imagens/Pasted%20image%2020261209140331.png)
 
 ### Lição 2
 * Ao final da lição, a chamada *"Próximo passo: no Módulo 2, antes do primeiro uso real de memória, projetos e arquivos, você decide o que pode — e o que não pode — entrar numa conversa com o ChatGPT"* cita o *"Módulo 2"* dentro da própria segunda lição, podendo gerar alguma confusão na sequência.

@@ -1,7 +1,7 @@
 ---
 tipo: revisao-de-curso
 trilha: T1
-curso: Oficinas
+curso: ChatGPT Chat - Hands on
 data: 2026-12-17
 status: enviado
 tags:

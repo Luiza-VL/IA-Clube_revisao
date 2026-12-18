@@ -1,7 +1,7 @@
 ---
 tipo: revisao-de-curso
 trilha: T1
-curso:
+curso: Gemini Chat - Hands on
 data: 2026-12-18
 status: enviado
 tags:

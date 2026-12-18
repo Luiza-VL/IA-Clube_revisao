@@ -21,7 +21,7 @@ tags:
 ### Grave
 * **Instruções (Atalho no Windows):** O texto indica que `Alt + Espaço` abre o Gemini no Windows sem sair do que se está fazendo, mas o atalho não funciona pelo navegador por depender da instalação do aplicativo desktop dedicado do Gemini (não mencionada no roteiro), além de poder conflitar com outros aplicativos que usam o mesmo atalho, como o app do ChatGPT.
 
-### Intermediário
+### Leve
 * **Atividades (Gabarito):** O gabarito já exibe a resposta logo acima, entregando o resultado antes da conferência.
 
 ---

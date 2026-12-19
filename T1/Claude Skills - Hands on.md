@@ -8,6 +8,7 @@ tags:
   - revisao
   - claude
   - oficinas
+  - trilha-T1
 ---
 
 # Observações — Oficinas de Skills (Claude)

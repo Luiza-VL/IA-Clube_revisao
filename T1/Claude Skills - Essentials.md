@@ -7,6 +7,7 @@ status: enviado
 tags:
   - revisao
   - agent-skills
+  - trilha-T1
 ---
 
 # Observações — Agent Skills
